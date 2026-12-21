@@ -1,0 +1,26 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (tests only; the site itself has no dependencies)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Local exports and private dream notes — never commit these
+*.local.json
+exports/
+private/
+
+# Build / deployment artifacts
+dist/
+_site/
+.cache/
