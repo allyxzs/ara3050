@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 3050 · Dreamer · Shooting Stars</title><meta name="description" content="Wishes written in streaks of light across the night sky.">
+<style>
+:root{--c:#1e3a8a;--soft:#dbeafe}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--soft);color:#1c1917}
+header{background:var(--c);color:#fff;padding:1.2rem}header h1{margin:.2rem 0;font-size:1.5rem}.icon{font-size:2.2rem}
+main{max-width:960px;margin:auto;padding:1rem;display:grid;gap:1rem}section{background:#fff;border-radius:14px;padding:1rem;box-shadow:0 2px 8px #0002}
+button,select,input,textarea{font:inherit;padding:.45rem .6rem;border-radius:8px;border:1px solid #a8a29e}button{background:var(--c);color:#fff;border:0;cursor:pointer;margin:.15rem}
+button.ghost{background:#fff;color:var(--c);border:1px solid var(--c)}button.done{opacity:.45}
+.card{border:1px solid #e7e5e4;border-radius:10px;padding:.7rem;margin:.5rem 0}label{display:block;margin:.4rem 0}
+textarea{width:100%;min-height:90px}footer{text-align:center;padding:1rem;color:#57534e}
+.layout1 section{border-left:6px solid var(--c)}.layout2 section{border-top:6px solid var(--c)}
+.layout3 main{max-width:760px}.layout3 section{border-radius:4px}.layout4 section{border:2px dashed var(--c)}
+.tl{border-left:4px solid var(--c);margin-left:.6rem;padding-left:1rem}.tl div{margin:.6rem 0}
+</style></head><body class="layout0">
+<header><div class="icon">🌠</div><h1 id="h1"></h1><p id="tag"></p>
+<label>🌐 <select id="lang"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></label></header>
+<main>
+<section><h2 id="toolH"></h2><div id="tool" data-tool="stars"></div></section>
+<section><h2 id="factsH"></h2><input id="q" type="search" style="width:100%"><div id="facts"></div></section>
+<section><h2 id="quizH"></h2><div id="quiz"></div><button id="check"></button> <strong id="score"></strong><div id="feedback"></div></section>
+<section><h2 id="notesH"></h2><textarea id="notes"></textarea><p id="saveNote"></p></section>
+</main><footer>ARA 3050 · <a href="https://allyxzs.github.io/ara3099/" id="home"></a></footer>
+<script>
+const D={"num": 3050, "role": 0, "theme": "stars", "kind": "oracle", "content": {"name": {"en": "Shooting Stars", "pt": "Estrelas Cadentes", "es": "Estrellas Fugaces"}, "tagline": {"en": "Wishes written in streaks of light across the night sky.", "pt": "Desejos escritos em rastros de luz pelo céu noturno.", "es": "Deseos escritos en estelas de luz por el cielo nocturno."}, "facts": [{"en": "A shooting star is not a star at all: it is a meteor, a small grain of rock or dust burning up as it enters Earth's atmosphere at high speed.", "pt": "Uma estrela cadente não é uma estrela: é um meteoro, um pequeno grão de rocha ou poeira que queima ao entrar na atmosfera da Terra em alta velocidade.", "es": "Una estrella fugaz no es una estrella: es un meteoro, un pequeño grano de roca o polvo que se quema al entrar en la atmósfera terrestre a gran velocidad."}, {"en": "Most meteors burn up between about 80 and 120 kilometers above the ground, long before they could reach the surface.", "pt": "A maioria dos meteoros queima entre cerca de 80 e 120 quilômetros acima do solo, muito antes de poder atingir a superfície.", "es": "La mayoría de los meteoros se queman entre unos 80 y 120 kilómetros sobre el suelo, mucho antes de poder llegar a la superficie."}, {"en": "Meteor showers happen when Earth passes through a stream of debris left behind by a comet or asteroid, producing many meteors in a few nights.", "pt": "Chuvas de meteoros acontecem quando a Terra atravessa um rastro de detritos deixado por um cometa ou asteroide, produzindo muitos meteoros em poucas noites.", "es": "Las lluvias de meteoros ocurren cuando la Tierra atraviesa una corriente de restos dejada por un cometa o asteroide, produciendo muchos meteoros en pocas noches."}, {"en": "The Perseids peak every August and come from debris of comet Swift-Tuttle; the Geminids peak in December and come from asteroid 3200 Phaethon.", "pt": "As Perseidas atingem o pico todo mês de agosto e vêm de detritos do cometa Swift-Tuttle; as Geminídeas atingem o pico em dezembro e vêm do asteroide 3200 Phaethon.", "es": "Las Perseidas alcanzan su máximo cada agosto y proceden de restos del cometa Swift-Tuttle; las Gemínidas alcanzan su máximo en diciembre y proceden del asteroide 3200 Faetón."}, {"en": "Making a wish on a shooting star is a folk tradition found in many cultures; it is a charming custom, not a scientific effect of the meteor.", "pt": "Fazer um desejo a uma estrela cadente é uma tradição popular presente em muitas culturas; é um costume encantador, não um efeito científico do meteoro.", "es": "Pedir un deseo a una estrella fugaz es una tradición popular presente en muchas culturas; es una costumbre encantadora, no un efecto científico del meteoro."}, {"en": "An especially bright meteor is called a fireball, and if a piece survives and lands on Earth, that recovered rock is called a meteorite.", "pt": "Um meteoro especialmente brilhante é chamado de bola de fogo, e se um pedaço sobrevive e cai na Terra, essa rocha recuperada é chamada de meteorito.", "es": "Un meteoro especialmente brillante se llama bola de fuego, y si un trozo sobrevive y cae a la Tierra, esa roca recuperada se llama meteorito."}], "quiz": [{"q": {"en": "What is a shooting star, really?", "pt": "O que é uma estrela cadente, na realidade?", "es": "¿Qué es una estrella fugaz en realidad?"}, "options": [{"en": "A meteor burning in the atmosphere", "pt": "Um meteoro queimando na atmosfera", "es": "Un meteoro quemándose en la atmósfera"}, {"en": "A star falling out of its constellation", "pt": "Uma estrela caindo de sua constelação", "es": "Una estrella cayendo de su constelación"}, {"en": "A planet moving very fast", "pt": "Um planeta se movendo muito rápido", "es": "Un planeta moviéndose muy rápido"}], "answer": 0}, {"q": {"en": "Which shower peaks in August from comet Swift-Tuttle debris?", "pt": "Qual chuva atinge o pico em agosto com detritos do cometa Swift-Tuttle?", "es": "¿Qué lluvia alcanza su máximo en agosto con restos del cometa Swift-Tuttle?"}, "options": [{"en": "The Geminids", "pt": "As Geminídeas", "es": "Las Gemínidas"}, {"en": "The Perseids", "pt": "As Perseidas", "es": "Las Perseidas"}, {"en": "The Leonids", "pt": "As Leônidas", "es": "Las Leónidas"}], "answer": 1}, {"q": {"en": "What is a meteor rock called after it lands on Earth?", "pt": "Como se chama a rocha de um meteoro depois que ela cai na Terra?", "es": "¿Cómo se llama la roca de un meteoro después de caer a la Tierra?"}, "options": [{"en": "A fireball", "pt": "Uma bola de fogo", "es": "Una bola de fuego"}, {"en": "A comet", "pt": "Um cometa", "es": "Un cometa"}, {"en": "A meteorite", "pt": "Um meteorito", "es": "Un meteorito"}], "answer": 2}], "items": [{"name": {"en": "Perseids (August)", "pt": "Perseidas (agosto)", "es": "Perseidas (agosto)"}, "detail": {"en": "A famous summer shower in the Northern Hemisphere, linked to comet Swift-Tuttle and often rich in bright meteors.", "pt": "Uma famosa chuva de verão no Hemisfério Norte, ligada ao cometa Swift-Tuttle e muitas vezes rica em meteoros brilhantes.", "es": "Una famosa lluvia de verano en el hemisferio norte, vinculada al cometa Swift-Tuttle y a menudo rica en meteoros brillantes."}}, {"name": {"en": "Geminids (December)", "pt": "Geminídeas (dezembro)", "es": "Gemínidas (diciembre)"}, "detail": {"en": "One of the year's strongest showers, fed by asteroid 3200 Phaethon, with slow, colorful meteors.", "pt": "Uma das chuvas mais fortes do ano, alimentada pelo asteroide 3200 Phaethon, com meteoros lentos e coloridos.", "es": "Una de las lluvias más fuertes del año, alimentada por el asteroide 3200 Faetón, con meteoros lentos y coloridos."}}, {"name": {"en": "Quadrantids (January)", "pt": "Quadrantídeas (janeiro)", "es": "Cuadrántidas (enero)"}, "detail": {"en": "A brief, sharp January peak associated with asteroid 2003 EH1; easy to miss if the sky is cloudy that night.", "pt": "Um pico breve e intenso em janeiro, associado ao asteroide 2003 EH1; fácil de perder se o céu estiver nublado naquela noite.", "es": "Un pico breve e intenso en enero, asociado al asteroide 2003 EH1; fácil de perderse si el cielo está nublado esa noche."}}, {"name": {"en": "Eta Aquariids (May)", "pt": "Eta Aquáridas (maio)", "es": "Eta Acuáridas (mayo)"}, "detail": {"en": "Fast meteors from Halley's Comet debris, often best seen before dawn, especially from southern latitudes.", "pt": "Meteoros rápidos de detritos do cometa Halley, muitas vezes melhor vistos antes do amanhecer, especialmente em latitudes do sul.", "es": "Meteoros rápidos de restos del cometa Halley, a menudo mejor visibles antes del amanecer, especialmente desde latitudes del sur."}}, {"name": {"en": "Leonids (November)", "pt": "Leônidas (novembro)", "es": "Leónidas (noviembre)"}, "detail": {"en": "Linked to comet Tempel-Tuttle, this shower is famous for rare meteor storms, such as the great displays of 1833 and 1966.", "pt": "Ligada ao cometa Tempel-Tuttle, esta chuva é famosa por raras tempestades de meteoros, como as grandes exibições de 1833 e 1966.", "es": "Vinculada al cometa Tempel-Tuttle, esta lluvia es famosa por raras tormentas de meteoros, como las grandes exhibiciones de 1833 y 1966."}}, {"name": {"en": "Wish-Keeper's Notebook", "pt": "Caderno do Guardião de Desejos", "es": "Cuaderno del Guardián de Deseos"}, "detail": {"en": "A fictional journal for recording each wish, the date, and whether life later found a way to grant it.", "pt": "Um diário fictício para registrar cada desejo, a data e se a vida depois encontrou um jeito de realizá-lo.", "es": "Un diario ficticio para registrar cada deseo, la fecha y si la vida después encontró la forma de concederlo."}}], "terms": [{"term": {"en": "Meteor", "pt": "Meteoro", "es": "Meteoro"}, "def": {"en": "The streak of light made when a small space rock burns up in the atmosphere.", "pt": "O rastro de luz produzido quando uma pequena rocha espacial queima na atmosfera.", "es": "La estela de luz producida cuando una pequeña roca espacial se quema en la atmósfera."}}, {"term": {"en": "Meteoroid", "pt": "Meteoroide", "es": "Meteoroide"}, "def": {"en": "The small rock or dust grain itself while it is still traveling through space.", "pt": "A própria pequena rocha ou grão de poeira enquanto ainda viaja pelo espaço.", "es": "La propia roca pequeña o grano de polvo mientras aún viaja por el espacio."}}, {"term": {"en": "Radiant", "pt": "Radiante", "es": "Radiante"}, "def": {"en": "The point in the sky from which a shower's meteors appear to spread out.", "pt": "O ponto do céu a partir do qual os meteoros de uma chuva parecem se espalhar.", "es": "El punto del cielo desde el cual los meteoros de una lluvia parecen dispersarse."}}, {"term": {"en": "Fireball", "pt": "Bola de fogo", "es": "Bola de fuego"}, "def": {"en": "An exceptionally bright meteor, often brighter than the planet Venus.", "pt": "Um meteoro excepcionalmente brilhante, muitas vezes mais brilhante que o planeta Vênus.", "es": "Un meteoro excepcionalmente brillante, a menudo más brillante que el planeta Venus."}}]}, "str": {"en": {"facts": "Facts & lore", "search": "Search facts…", "quiz": "Quiz", "score": "Score", "check": "Check answers", "tool": "Creative tool", "notes": "My notes", "fav": "Favorite", "save": "Saved locally in your browser.", "correct": "Correct!", "wrong": "Not quite.", "home": "Catalog hub", "generate": "Generate", "again": "Generate another", "seed": "Seed word (optional)", "name": "Name", "title": "Title", "detail": "Detail", "date": "Date", "add": "Add entry", "records": "My journal", "remove": "Remove", "question": "Ask a fictional question…", "oracleNote": "Fictional oracle for fun and storytelling — not a prediction.", "mapNote": "Imaginary map generated from your seed.", "power": "Power", "wisdom": "Wisdom", "courage": "Courage", "mystery": "Mystery", "sheet": "Character sheet", "elements": "Elements", "copyHint": "Copy your creation into your notes to keep it."}, "pt": {"facts": "Fatos & folclore", "search": "Buscar fatos…", "quiz": "Quiz", "score": "Pontos", "check": "Conferir respostas", "tool": "Ferramenta criativa", "notes": "Minhas notas", "fav": "Favorito", "save": "Salvo localmente no seu navegador.", "correct": "Correto!", "wrong": "Não foi dessa vez.", "home": "Hub catálogo", "generate": "Gerar", "again": "Gerar outro", "seed": "Palavra-semente (opcional)", "name": "Nome", "title": "Título", "detail": "Detalhe", "date": "Data", "add": "Adicionar registro", "records": "Meu diário", "remove": "Remover", "question": "Faça uma pergunta fictícia…", "oracleNote": "Oráculo fictício, para diversão e histórias — não é previsão.", "mapNote": "Mapa imaginário gerado da sua semente.", "power": "Poder", "wisdom": "Sabedoria", "courage": "Coragem", "mystery": "Mistério", "sheet": "Ficha de personagem", "elements": "Elementos", "copyHint": "Copie sua criação para as notas para guardá-la."}, "es": {"facts": "Datos y folclore", "search": "Buscar datos…", "quiz": "Cuestionario", "score": "Puntos", "check": "Revisar respuestas", "tool": "Herramienta creativa", "notes": "Mis notas", "fav": "Favorito", "save": "Guardado localmente en tu navegador.", "correct": "¡Correcto!", "wrong": "No es esa.", "home": "Hub catálogo", "generate": "Generar", "again": "Generar otro", "seed": "Palabra semilla (opcional)", "name": "Nombre", "title": "Título", "detail": "Detalle", "date": "Fecha", "add": "Añadir registro", "records": "Mi diario", "remove": "Quitar", "question": "Haz una pregunta ficticia…", "oracleNote": "Oráculo ficticio, para divertirse e inventar historias: no es una predicción.", "mapNote": "Mapa imaginario generado desde tu semilla.", "power": "Poder", "wisdom": "Sabiduría", "courage": "Valor", "mystery": "Misterio", "sheet": "Ficha de personaje", "elements": "Elementos", "copyHint": "Copia tu creación en tus notas para guardarla."}}, "toolTitle": {"en": "Wish upon a star", "pt": "Pedido a uma estrela cadente", "es": "Pide un deseo a una estrella"}, "roleNames": {"en": "Dreamer", "pt": "Sonhador", "es": "Soñador"}};
+const NS='ara3050:';
+let lang=localStorage.getItem(NS+'lang')||'en';
+const $=id=>document.getElementById(id);
+const S=()=>D.str[lang], C=()=>D.content;
+const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function elementsHTML(){return '<h3>'+S().elements+'</h3>'+C().items.map(i=>`<div class="card"><strong>${escH(i.name[lang])}</strong><br>${escH(i.detail[lang])}</div>`).join('')+'<h3>'+S().facts+'</h3>'+C().terms.map(t=>`<div class="card"><strong>${escH(t.term[lang])}</strong> — ${escH(t.def[lang])}</div>`).join('')}
+const SYL=['ara','bel','cor','dra','el','fen','gal','hal','ith','jor','kel','lum','mir','nor','or','pel','quel','rin','sel','thor','ul','vel','wyn','yor','zel','an','is','on','ia','ea'];
+function seeded(str){let h=2166136261;for(const c of String(str)){h^=c.codePointAt(0);h=Math.imul(h,16777619)}return()=>{h=Math.imul(h^h>>>15,2246822507);h^=h>>>13;return(h>>>0)/4294967296}}
+function makeName(r){const n=2+Math.floor(r()*2);let s='';for(let i=0;i<n;i++)s+=SYL[Math.floor(r()*SYL.length)];return s[0].toUpperCase()+s.slice(1)}
+function pick(r,a){return a[Math.floor(r()*a.length)]}
+function tool(){
+ const el=$('tool'), k=D.kind;
+ if(k==='gen'||k==='story'){
+  el.innerHTML=`<label>${S().seed} <input id="seed"></label><button id="gen">${S().generate}</button><div class="card" id="out"></div><p><small>${S().copyHint}</small></p>${elementsHTML()}`;
+  $('gen').onclick=()=>{const r=seeded(($('seed').value||Math.random())+D.num);const i=pick(r,C().items),t=pick(r,C().terms),f=pick(r,C().facts)[lang];
+   $('out').innerHTML=`<strong>${makeName(r)}</strong> — ${escH(i.name[lang])}<br>${escH(i.detail[lang])}<br><em>${escH(t.term[lang])}: ${escH(t.def[lang])}</em><br>${escH(f)}`};
+ }
+ else if(k==='journal'){
+  el.innerHTML=`<label>${S().date} <input id="d1" type="date"></label><label>${S().title} <input id="t1"></label><label>${S().detail} <input id="t2"></label>
+  <button id="add">${S().add}</button> <button id="gen" class="ghost">${S().generate}</button><div class="card" id="out"></div><h3>${S().records}</h3><ul id="list"></ul>${elementsHTML()}`;
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'journal')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.d||'')}</strong> ${escH(r.t)} — ${escH(r.x)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'journal',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'journal')||'[]');
+   a.unshift({d:$('d1').value,t:$('t1').value,x:$('t2').value});localStorage.setItem(NS+'journal',JSON.stringify(a));$('t1').value=$('t2').value='';draw()};
+  $('gen').onclick=()=>{const r=seeded(Math.random()+D.num);const i=pick(r,C().items);$('out').textContent=i.name[lang]+': '+i.detail[lang]};
+  draw();
+ }
+ else if(k==='sheet'){
+  el.innerHTML=`<label>${S().name} <input id="nm"></label><label>${S().title} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])}</option>`).join('')}</select></label>
+  ${['power','wisdom','courage','mystery'].map(a=>`<label>${S()[a]} <input type="range" id="st-${a}" min="1" max="10" value="5"> <span id="v-${a}">5</span></label>`).join('')}
+  <button id="gen">${S().generate}</button><div class="card" id="out"></div><p><small>${S().copyHint}</small></p>${elementsHTML()}`;
+  ['power','wisdom','courage','mystery'].forEach(a=>$('st-'+a).oninput=e=>$('v-'+a).textContent=e.target.value);
+  $('gen').onclick=()=>{const i=C().items[$('sel').value];const r=seeded(($('nm').value||'x')+D.num);
+   const stats=['power','wisdom','courage','mystery'].map(a=>S()[a]+' '+'★'.repeat(+$('st-'+a).value)).join(' · ');
+   $('out').innerHTML=`<strong>${escH($('nm').value||makeName(r))}</strong> — ${escH(i.name[lang])}<br>${escH(i.detail[lang])}<br>${stats}`};
+ }
+ else if(k==='map'){
+  el.innerHTML=`<label>${S().seed} <input id="seed"></label><button id="gen">${S().generate}</button><p><small>${S().mapNote}</small></p><div id="map"></div><div class="card" id="out"></div>${elementsHTML()}`;
+  const draw=()=>{const r=seeded(($('seed').value||'ara')+D.num);const cells=[];
+   const glyphs=['·','·','🌲','⛰️','🌊','🏰','✨','🌀','💎','🌙'];
+   for(let y=0;y<10;y++){let row='';for(let x=0;x<16;x++)row+=pick(r,glyphs)+' ';cells.push(row)}
+   $('map').innerHTML=`<pre style="font-size:1.15rem;line-height:1.5;overflow-x:auto;background:#111827;color:#e5e7eb;padding:1rem;border-radius:12px">${cells.join(String.fromCharCode(10))}</pre>`;
+   const i=pick(r,C().items);$('out').innerHTML=`<strong>${makeName(r)}</strong> — ${escH(i.name[lang])}<br>${escH(i.detail[lang])}`};
+  $('gen').onclick=draw;draw();
+ }
+ else if(k==='oracle'){
+  el.innerHTML=`<label>${S().question} <input id="q1" style="width:100%"></label><button id="gen">${S().generate}</button>
+  <div class="card" id="out"></div><p><small>${S().oracleNote}</small></p>${elementsHTML()}`;
+  $('gen').onclick=()=>{const r=seeded(($('q1').value||Math.random())+D.num+Date.now()%7);const i=pick(r,C().items),t=pick(r,C().terms);
+   $('out').innerHTML=`🔮 <strong>${escH(i.name[lang])}</strong><br>${escH(i.detail[lang])}<br><em>${escH(t.term[lang])}: ${escH(t.def[lang])}</em>`};
+ }
+ else if(k==='maze'){
+  el.innerHTML=`<button id="gen">${S().again}</button><div id="maze" style="font-size:1.3rem;line-height:1.35;margin-top:.6rem"></div><p id="msg"></p>${elementsHTML()}`;
+  let grid=[],px=1,py=1;
+  const draw=()=>{$('maze').innerHTML=grid.map((row,y)=>row.map((c,x)=>(x===px&&y===py)?'🧙':c).join('')).join('<br>')};
+  const build=()=>{const W=15,H=11;grid=Array.from({length:H},()=>Array(W).fill('⬛'));
+   const r=seeded(Math.random()+D.num);const stack=[[1,1]];grid[1][1]='⬜';
+   while(stack.length){const [x,y]=stack[stack.length-1];const dirs=[[2,0],[-2,0],[0,2],[0,-2]].filter(([dx,dy])=>x+dx>0&&x+dx<W-1&&y+dy>0&&y+dy<H-1&&grid[y+dy][x+dx]==='⬛');
+    if(!dirs.length){stack.pop();continue}const [dx,dy]=pick(r,dirs);grid[y+dy/2][x+dx/2]='⬜';grid[y+dy][x+dx]='⬜';stack.push([x+dx,y+dy])}
+   grid[H-2][W-2]='💎';px=1;py=1;$('msg').textContent='';draw()};
+  $('gen').onclick=build;build();
+  el.tabIndex=0;el.onkeydown=e=>{const d={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];if(!d)return;e.preventDefault();
+   const nx=px+d[0],ny=py+d[1];if(grid[ny]&&grid[ny][nx]!=='⬛'){px=nx;py=ny;draw();if(grid[py][px]==='💎')$('msg').textContent='💎 '+S().correct}};
+ }
+ else if(k==='hunt'){
+  el.innerHTML=`<button id="gen">${S().generate}</button><div class="card" id="out"></div><div id="opts"></div><p id="msg"></p>${elementsHTML()}`;
+  let target=0,step=0;
+  const start=()=>{step=0;const r=seeded(Math.random()+D.num);target=Math.floor(r()*C().items.length);next()};
+  const next=()=>{const i=C().items[target];$('out').textContent=(step+1)+'/3 — '+i.detail[lang];
+   $('opts').innerHTML=C().items.map((it,x)=>`<button data-x="${x}" class="ghost">${escH(it.name[lang])}</button>`).join('');
+   $('opts').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(+b.dataset.x===target){step++;$('msg').textContent=S().correct;
+     if(step>=3){$('out').textContent='💎 '+S().correct;$('opts').innerHTML=''}else{target=(target+1+Math.floor(Math.random()*5))%C().items.length;next()}}
+    else $('msg').textContent=S().wrong})};
+  $('gen').onclick=start;start();
+ }
+}
+function render(){
+ document.documentElement.lang=lang==='pt'?'pt-BR':lang;$('lang').value=lang;
+ $('h1').textContent=`ARA ${D.num} · ${D.roleNames[lang]} · ${C().name[lang]}`;$('tag').textContent=C().tagline[lang];
+ $('toolH').textContent=S().tool+': '+D.toolTitle[lang];$('factsH').textContent=S().facts;$('q').placeholder=S().search;
+ $('quizH').textContent=S().quiz;$('check').textContent=S().check;$('notesH').textContent=S().notes;$('saveNote').textContent=S().save;$('home').textContent=S().home;
+ const favs=JSON.parse(localStorage.getItem(NS+'favs')||'[]');
+ const drawFacts=()=>{const q=$('q').value.toLowerCase();$('facts').innerHTML=C().facts.map((f,i)=>({f,i})).filter(x=>x.f[lang].toLowerCase().includes(q)).map(x=>`<div class="card">${escH(x.f[lang])} <button data-fav="${x.i}">${favs.includes(x.i)?'★':'☆'} ${S().fav}</button></div>`).join('');
+  $('facts').querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fav;const a=JSON.parse(localStorage.getItem(NS+'favs')||'[]');const j=a.indexOf(i);j<0?a.push(i):a.splice(j,1);localStorage.setItem(NS+'favs',JSON.stringify(a));render()})};
+ $('q').oninput=drawFacts;drawFacts();
+ $('quiz').innerHTML=C().quiz.map((qq,i)=>`<div class="card"><p>${escH(qq.q[lang])}</p>${qq.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${escH(o[lang])}</label>`).join('')}</div>`).join('');
+ $('score').textContent=S().score+': '+(localStorage.getItem(NS+'score')||'0');
+ tool();
+}
+$('check').onclick=()=>{let sc=0;const fb=C().quiz.map((qq,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);const ok=sel&&+sel.value===qq.answer;if(ok)sc++;return (i+1)+'. '+(ok?S().correct:S().wrong)});localStorage.setItem(NS+'score',sc);$('score').textContent=S().score+': '+sc+'/3';$('feedback').innerHTML=fb.join('<br>')};
+$('lang').onchange=e=>{lang=e.target.value;localStorage.setItem(NS+'lang',lang);render()};
+$('notes').value=localStorage.getItem(NS+'notes')||'';$('notes').oninput=e=>localStorage.setItem(NS+'notes',e.target.value);
+render();
+</script></body></html>
